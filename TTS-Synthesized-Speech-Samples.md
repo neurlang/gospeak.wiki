@@ -4,8 +4,10 @@
 
 https://github.com/user-attachments/assets/c49799fe-7911-49b9-a2e4-49df7732fbc7
 
-- 15.933155276s models load/parsing time
-- 32.184556ms word synthesis time
+- 15.933155276 s models load/parsing time
+- 32.184556 ms word synthesis time (CPU)
+- 587 ms word duration
+- 0.055 real time factor
 
 ## Ground truth
 
@@ -18,8 +20,10 @@ https://github.com/user-attachments/assets/30673a60-3a17-4a69-929e-053d53f2fb01
 https://github.com/user-attachments/assets/5bcd202c-654d-47eb-a622-47178eeb1141
 
 
-- 16.090922205s models load/parsing time
-- 47.960845ms word synthesis time
+- 16.090922205 s models load/parsing time
+- 47.960845 ms word synthesis time (CPU)
+- 853 ms word duration
+- 0.056 real time factor
 
 ## Ground truth
 
