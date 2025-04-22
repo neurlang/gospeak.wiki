@@ -4,7 +4,8 @@
 
 https://github.com/user-attachments/assets/c49799fe-7911-49b9-a2e4-49df7732fbc7
 
-7.101s total time
+- 15.933155276s models load/parsing time
+- 32.184556ms word synthesis time
 
 ## Ground truth
 
@@ -16,7 +17,9 @@ https://github.com/user-attachments/assets/30673a60-3a17-4a69-929e-053d53f2fb01
 
 https://github.com/user-attachments/assets/5bcd202c-654d-47eb-a622-47178eeb1141
 
-15.065s total time
+
+- 16.090922205s models load/parsing time
+- 47.960845ms word synthesis time
 
 ## Ground truth
 
