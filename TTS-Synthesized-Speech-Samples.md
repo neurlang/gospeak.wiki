@@ -2,12 +2,12 @@
 
 ## Synthesized v0.0.2
 
+https://github.com/user-attachments/assets/286fb799-21bb-4c30-b469-834dbfd20a23
+
 - 8.831913208 s load/parsing time (CPU)
 - 29.188835 ms word synthesis time (CPU)
 - 587 ms word duration
 - 0.050 real time factor
-
-https://github.com/user-attachments/assets/286fb799-21bb-4c30-b469-834dbfd20a23
 
 ## Synthesized v0.0.1
 
@@ -26,12 +26,12 @@ https://github.com/user-attachments/assets/30673a60-3a17-4a69-929e-053d53f2fb01
 
 ## Synthesized v0.0.2
 
+https://github.com/user-attachments/assets/3c87733b-ae44-465f-a28f-cd2fc9c7c17a
+
 - 7.624449692 s models load/parsing time (CPU)
 - 14.157522 ms word synthesis time (CPU)
 - 779 ms word duration
 - 0.017 real time factor
-
-https://github.com/user-attachments/assets/3c87733b-ae44-465f-a28f-cd2fc9c7c17a
 
 ## Synthesized v0.0.1
 
