@@ -2,7 +2,8 @@
 
 ## Synthesized v0.0.2
 
-https://github.com/user-attachments/assets/286fb799-21bb-4c30-b469-834dbfd20a23
+https://github.com/user-attachments/assets/fded40bf-9fc1-452b-b7ad-1ae65ac56c5a
+
 
 - 8.831913208 s load/parsing time (CPU)
 - 29.188835 ms word synthesis time (CPU)
@@ -26,7 +27,7 @@ https://github.com/user-attachments/assets/30673a60-3a17-4a69-929e-053d53f2fb01
 
 ## Synthesized v0.0.2
 
-https://github.com/user-attachments/assets/3c87733b-ae44-465f-a28f-cd2fc9c7c17a
+https://github.com/user-attachments/assets/62379041-e6d9-4f85-b8d9-67cd3770c75e
 
 - 7.624449692 s models load/parsing time (CPU)
 - 14.157522 ms word synthesis time (CPU)
@@ -47,6 +48,16 @@ https://github.com/user-attachments/assets/5bcd202c-654d-47eb-a622-47178eeb1141
 https://github.com/user-attachments/assets/4d563e1f-f852-41eb-9a91-257b213906b5
 
 # Key take aways
+
+# v0.0.2
+
+- The final phone "sh" is fixed
+- The system is able to synthesize words from its training set
+- Quality is slightly degraded, due to K-means only
+- Quality is subjectively higher than competitor systems
+- Synth time (8-9 seconds) absolutely dominated by model load/parsing, the synthesis time itself was 20x - 58x faster than realtime
+
+# v0.0.1
 
 - The final phone "sh" is due to bug, will be fixed
 - The system is able to synthesize words from its training set
