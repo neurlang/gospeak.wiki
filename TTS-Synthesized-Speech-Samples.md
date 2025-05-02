@@ -1,10 +1,19 @@
 # Word 1 - Robot
 
-## Synthesized
+## Synthesized v0.0.2
+
+- 8.831913208 s load/parsing time (CPU)
+- 29.188835 ms word synthesis time (CPU)
+- 587 ms word duration
+- 0.050 real time factor
+
+https://github.com/user-attachments/assets/286fb799-21bb-4c30-b469-834dbfd20a23
+
+## Synthesized v0.0.1
 
 https://github.com/user-attachments/assets/c49799fe-7911-49b9-a2e4-49df7732fbc7
 
-- 15.933155276 s models load/parsing time
+- 15.933155276 s models load/parsing time (CPU)
 - 32.184556 ms word synthesis time (CPU)
 - 587 ms word duration
 - 0.055 real time factor
@@ -15,12 +24,20 @@ https://github.com/user-attachments/assets/30673a60-3a17-4a69-929e-053d53f2fb01
 
 # Word 2 - Linux
 
-## Synthesized
+## Synthesized v0.0.2
+
+- 7.624449692 s models load/parsing time (CPU)
+- 14.157522 ms word synthesis time (CPU)
+- 779 ms word duration
+- 0.017 real time factor
+
+https://github.com/user-attachments/assets/3c87733b-ae44-465f-a28f-cd2fc9c7c17a
+
+## Synthesized v0.0.1
 
 https://github.com/user-attachments/assets/5bcd202c-654d-47eb-a622-47178eeb1141
 
-
-- 16.090922205 s models load/parsing time
+- 16.090922205 s models load/parsing time (CPU)
 - 47.960845 ms word synthesis time (CPU)
 - 853 ms word duration
 - 0.056 real time factor
