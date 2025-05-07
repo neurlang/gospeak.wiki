@@ -1,5 +1,12 @@
 # Word 1 - Robot
 
+## Synthesized v0.0.3
+
+
+https://github.com/user-attachments/assets/357b093f-7d24-48ee-b127-36e257002ee0
+
+
+
 ## Synthesized v0.0.2
 
 https://github.com/user-attachments/assets/fded40bf-9fc1-452b-b7ad-1ae65ac56c5a
@@ -24,6 +31,10 @@ https://github.com/user-attachments/assets/c49799fe-7911-49b9-a2e4-49df7732fbc7
 https://github.com/user-attachments/assets/30673a60-3a17-4a69-929e-053d53f2fb01
 
 # Word 2 - Linux
+
+## Synthesized v0.0.3
+
+https://github.com/user-attachments/assets/b4c32fab-95fc-4c1a-8ee3-47e6870853d3
 
 ## Synthesized v0.0.2
 
