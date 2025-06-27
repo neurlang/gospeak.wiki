@@ -1,3 +1,20 @@
+# Sentence 1 - Japanese sentence
+
+### 純子さんやイヤー温泉まで運転してくださった、おじさまにもくれぐれもよろしくお礼をお伝えください。
+
+## Synthesized v0.0.4
+
+
+https://github.com/user-attachments/assets/de71a2c5-1102-4f90-9f56-f433fb81ab89
+
+
+
+## Ground truth
+
+https://github.com/user-attachments/assets/a84d3494-3f00-49b1-85f7-c838278b7ee8
+
+
+
 # Word 1 - Robot
 
 ## Synthesized v0.0.4
